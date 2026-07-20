@@ -1,0 +1,6 @@
+I ran file_utility, which writes 3 employee records to a binary file using
+open()/write(). Using lseek() to jump directly to record 2's byte offset
+(record_num * sizeof(Employee)) let me read it without touching records 0
+or 1, proving random access. After updating record 1 (Bob) in place, records
+0 and 2 were re-read and confirmed unchanged, proving the update only
+touched the target record instead of rewriting the whole file.

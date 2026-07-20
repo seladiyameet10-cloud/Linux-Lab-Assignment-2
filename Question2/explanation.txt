@@ -1,0 +1,6 @@
+I ran process_monitor, which forks 3 child processes. Two children finish
+quickly (2s) and are reaped immediately by the SIGCHLD handler using
+waitpid(WNOHANG), so they never sit as zombies. The third child was made to
+sleep 15s to simulate being unresponsive; once it exceeded the 4s timeout,
+the parent detected it via kill(pid, 0) and sent SIGTERM to terminate it,
+which was then also reaped cleanly.

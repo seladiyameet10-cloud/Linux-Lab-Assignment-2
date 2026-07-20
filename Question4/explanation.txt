@@ -1,0 +1,5 @@
+I ran log_monitor.sh in one terminal while appending lines to app.log from
+another. tail -f streamed new lines as they were written, grep --line-buffered
+filtered to only ERROR lines instantly (without waiting to buffer), and tee -a
+both displayed matches live and saved them to error_report.txt. The two INFO
+lines were correctly excluded from both the display and the saved report.

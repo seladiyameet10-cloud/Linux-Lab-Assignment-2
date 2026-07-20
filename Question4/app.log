@@ -1,0 +1,4 @@
+08:44:38 INFO server started
+08:44:43 ERROR database connection failed
+08:44:47 INFO request handled
+08:44:51 ERROR timeout on retry

@@ -1,0 +1,5 @@
+I ran duplicate_check.sh against 3 sample submission files, two of which
+(alice.py and bob.py) had identical content. The script used md5sum to hash
+each file's content rather than comparing filenames, correctly identified
+bob.py as a duplicate, backed up the 2 unique files to backup_unique/, and
+logged zero errors since no file operations failed.

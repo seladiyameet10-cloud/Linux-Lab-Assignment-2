@@ -1,0 +1,2 @@
+08:44:43 ERROR database connection failed
+08:44:51 ERROR timeout on retry
